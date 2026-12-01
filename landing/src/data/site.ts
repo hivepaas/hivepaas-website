@@ -10,10 +10,10 @@ export const DISCORD_URL = 'https://discord.com/invite/2TgD3zDb2e';
 export const DOCS_PLANS_URL = `${DOCS_URL}/plans-and-licenses`;
 
 // Where a customer asks for Apiary, which is sold by contact and not through
-// the checkout: sales@; support@ is for everything else (legal.ts).
+// the checkout. It is support@, the address for everything else too (legal.ts);
 // portal-web's CONTACT_SALES_URL uses the same address.
-export const SALES_EMAIL = 'sales@hivepaas.com';
-export const SALES_MAILTO = `mailto:${SALES_EMAIL}?subject=HivePaaS%20Apiary`;
+export const CONTACT_EMAIL = 'support@hivepaas.com';
+export const APIARY_MAILTO = `mailto:${CONTACT_EMAIL}?subject=HivePaaS%20Apiary`;
 
 // The other apps from the same hive, for the navbar's Products menu and the
 // footer. Each has its own landing site; the icons are their app icons,

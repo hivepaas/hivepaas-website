@@ -15,7 +15,7 @@ import {
   subscribeUrl,
   type Plan,
 } from '../../data/plans';
-import { SALES_EMAIL, SALES_MAILTO } from '../../data/site';
+import { APIARY_MAILTO, CONTACT_EMAIL } from '../../data/site';
 
 const cardPlans = plans.filter(p => p.id !== 'apiary');
 const apiary = getPlan('apiary');
@@ -138,8 +138,8 @@ const apiaryFeatures = [
         {apiaryFeatures.map(f => <li>{f}</li>)}
       </ul>
       <div class="plan-actions apiary-actions">
-        <a class="btn btn-secondary" href={SALES_MAILTO}>Contact us</a>
-        <span class="apiary-email">{SALES_EMAIL}</span>
+        <a class="btn btn-secondary" href={APIARY_MAILTO}>Contact us</a>
+        <span class="apiary-email">{CONTACT_EMAIL}</span>
       </div>
     </article>
 
