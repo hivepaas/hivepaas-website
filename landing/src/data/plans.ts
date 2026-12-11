@@ -31,7 +31,7 @@ export interface Plan {
   id: PlanId;
   name: string;
   tagline: string;
-  /** USD before tax; null for Bee (free) and Apiary (quoted). */
+  /** USD, ex. VAT; null for Bee (free) and Apiary (quoted). */
   prices: Record<Period, number> | null;
   limits: PlanLimits;
   /** Every sign-in provider, or only Bee's code hosts. */

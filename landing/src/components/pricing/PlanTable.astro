@@ -29,8 +29,8 @@ const dash: Cell = { text: '—', tone: 'muted' };
 
 // Each row: its name, a hint under it, and a plan's cell.
 const rows = [
-  { label: 'Monthly', sub: 'USD, before tax', cell: (p: Plan) => price(p, 'monthly') },
-  { label: 'Yearly', sub: `${YEARLY_DISCOUNT_PERCENT}% off`, cell: (p: Plan) => price(p, 'yearly') },
+  { label: 'Monthly', sub: 'USD, ex.\u00a0VAT', cell: (p: Plan) => price(p, 'monthly') },
+  { label: 'Yearly', sub: `USD, ex.\u00a0VAT, ${YEARLY_DISCOUNT_PERCENT}% off`, cell: (p: Plan) => price(p, 'yearly') },
   { label: 'Nodes', sub: 'Servers in the swarm', cell: (p: Plan) => limit(p.limits.nodes) },
   { label: 'Users', sub: 'Active or invited', cell: (p: Plan) => limit(p.limits.users) },
   { label: 'Apps', sub: 'Previews and system apps not counted', cell: (p: Plan) => limit(p.limits.apps) },
