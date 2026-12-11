@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-  <!-- shellwing's app icon: the window design's filled wing, in the light
+  <!-- Shellwing's app icon: the window design's filled wing, in the light
        mode's blue, on a pale tile with a gray rim. -->
   <defs>
     <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">

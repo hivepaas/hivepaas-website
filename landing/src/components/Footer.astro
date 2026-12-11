@@ -2,7 +2,7 @@
 // Footer.astro
 // Links to the home page's sections are absolute (/#features), so they work
 // from every page.
-import { DOCS_URL, GITHUB_URL, PRODUCTS } from '../data/site';
+import { CONTACT_EMAIL, DOCS_URL, GITHUB_URL, PRODUCTS } from '../data/site';
 ---
 
 <footer class="footer">
@@ -93,6 +93,10 @@ import { DOCS_URL, GITHUB_URL, PRODUCTS } from '../data/site';
         <span>
           HivePaaS sends no telemetry. With a license key, a daily check sends only the key and the installation ID,
           and can be turned off • This site counts visits with Umami, without cookies
+        </span>
+        <span class="footer-contact">
+          Questions, or something broken? Write to{' '}
+          <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
         </span>
       </div>
     </div>
@@ -236,6 +240,21 @@ import { DOCS_URL, GITHUB_URL, PRODUCTS } from '../data/site';
     max-width: 720px;
     text-align: center;
     line-height: 1.6;
+  }
+
+  .footer-contact {
+    display: block;
+    margin-top: 0.5rem;
+  }
+
+  .footer-contact a {
+    color: var(--text-secondary);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  .footer-contact a:hover {
+    color: var(--text-primary);
   }
 
   @media (min-width: 768px) {
