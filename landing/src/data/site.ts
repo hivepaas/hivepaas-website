@@ -32,7 +32,7 @@ export interface Product {
 
 export const PRODUCTS: Product[] = [
   {
-    name: 'shellwing',
+    name: 'Shellwing',
     href: SHELLWING_URL,
     icon: '/products/shellwing.svg',
     tagline: 'SSH client',
@@ -40,7 +40,7 @@ export const PRODUCTS: Product[] = [
       'Tabs, split panes, SFTP and port forwarding in a GPU-rendered terminal, with an encrypted vault that syncs between your devices.',
   },
   {
-    name: 'tracewing',
+    name: 'Tracewing',
     href: TRACEWING_URL,
     icon: '/products/tracewing.svg',
     tagline: 'HTTP debugging proxy',
@@ -48,7 +48,7 @@ export const PRODUCTS: Product[] = [
       'See, pause and change every request your mobile apps, desktop apps, servers and AI agents make — what DevTools cannot reach.',
   },
   {
-    name: 'packwing',
+    name: 'Packwing',
     href: PACKWING_URL,
     icon: '/products/packwing.svg',
     tagline: 'File archiver',
