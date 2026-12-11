@@ -81,12 +81,12 @@ const apiaryFeatures = [
                   <span class="price-amount">{formatUsd(plan.prices.monthly)}</span>
                   <span class="price-unit">/ month</span>
                 </p>
-                <p class="price-note price-monthly">billed monthly</p>
+                <p class="price-note price-monthly">billed monthly, ex.&nbsp;VAT</p>
                 <p class="price-line price-yearly">
                   <span class="price-amount">{formatUsd(perMonth(plan.prices.yearly))}</span>
                   <span class="price-unit">/ month</span>
                 </p>
-                <p class="price-note price-yearly">{formatUsd(plan.prices.yearly)} billed yearly</p>
+                <p class="price-note price-yearly">{formatUsd(plan.prices.yearly)} billed yearly, ex.&nbsp;VAT</p>
               </>
             ) : (
               <>
@@ -145,7 +145,7 @@ const apiaryFeatures = [
 
     <div class="plans-notes">
       <p>
-        <strong>Prices in USD.</strong> Taxes are calculated at checkout from your location; Paddle is our merchant
+        <strong>Prices in USD, ex.&nbsp;VAT.</strong> Tax is calculated at checkout from your location; Paddle is our merchant
         of record. A yearly price is {YEARLY_DISCOUNT_PERCENT}% off twelve monthly ones.
       </p>
       <p>
